@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", "Times New Roman", serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-parchment: #faf6f0;
+  --color-ink: #1f1712;
+  --color-amber: #8c3b1a;
+  --color-caramel: #b45309;
+  --color-crust: #6b2f16;
+  --color-sage: #3f6243;
+  --color-hairline: #e8dfd2;
+  --color-card: #fffdf9;
+  --color-muted: #6f6258;
+}
+
+html,
+body,
+#app {
+  min-height: 100%;
+}
+
+html {
+  background: #faf6f0;
+  color: #1f1712;
+  scroll-padding-top: 11rem;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background:
+    radial-gradient(1200px 500px at 50% -10%, rgba(180, 83, 9, 0.12), transparent 60%),
+    #faf6f0;
+  color: #1f1712;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.hero-fallback {
+  background:
+    radial-gradient(circle at 20% 20%, rgba(250, 246, 240, 0.18), transparent 36%),
+    linear-gradient(160deg, #6b2f16 0%, #8c3b1a 42%, #b45309 100%);
+}
