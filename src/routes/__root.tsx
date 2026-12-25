@@ -40,6 +40,13 @@ export const Route = createRootRoute({
       },
       { rel: 'stylesheet', href: appCss },
     ],
+    scripts: [
+      {
+        defer: true,
+        src: 'https://umami.glennsvanberg.se/script.js',
+        'data-website-id': '3931fe7c-e318-4f5e-95a3-fe33c99c7a06',
+      },
+    ],
   }),
   shellComponent: RootDocument,
 })
